@@ -8,6 +8,7 @@ import dennisJson from '../projetos/dennis/edicao.json';
 import autoridadeJson from '../projetos/autoridade/edicao.json';
 import escAdultoJson from '../projetos/escadulto/edicao.json';
 import pisTelaJson from '../projetos/pisada_tela/edicao.json';
+import autonomiaJson from '../projetos/autonomia/edicao.json';
 import {PisadaTelaReel, EdicaoPisadaTela, duracaoPisadaTela} from './PisadaTela';
 import {DivididoReel, EdicaoDividido} from './Dividido';
 import pisadaJson from '../projetos/pisada/edicao.json';
@@ -84,6 +85,15 @@ export const Root: React.FC = () => (
         sub: 'de diferença entre as pernas',
         etiqueta: 'Órtese sob medida',
       }}
+    />
+    <Composition
+      id="Autonomia"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(autonomiaJson as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: autonomiaJson as unknown as EdicaoPisadaTela}}
     />
     <Composition
       id="PisadaTela"

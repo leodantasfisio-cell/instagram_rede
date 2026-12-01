@@ -275,3 +275,7 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Refeito: mantida só a tela dividida; SEM legenda; fala cortada para ~51 s; estilo limpo (fundido suave, divisória branca fina, sem barra de progresso); só 4–5 títulos curtos; só adultos nas mídias.
 - Depois pediram: SEM tela dividida, só o áudio do especialista com mídias em tela cheia (`telaCheia`). Enquadrar com `zoom`/`origem` para o colete aparecer e o rosto do paciente ficar fora; evitar trechos com o paciente longe (colete pequeno).
 - Aprovado na prévia 4; final entregue (reel_escoliose_adulto.mp4 + legenda).
+
+### Criativo "Prova de Autonomia" (anúncio, @centroamputadosrn)
+- Roteiro da equipe (30 s): gancho no topo "O medo de cair...", processo 4 cortes de 3 s com rótulo (PROVA/AJUSTE/EQUILÍBRIO/TREINO ASSISTIDO), resultado com frases de empatia, CTA "Saiba Mais" (anúncio, não "link na bio").
+- Sem narração; a fala com fundo removido a equipe sobrepõe depois. Priorizar vídeos da pasta da Analice; NÃO repetir os clipes 022 (laser no encaixe) e 233.

@@ -25,7 +25,12 @@ type Cena = {
   cadeia?: {titulo: string; itens: string[]};
   textoNoTopo?: boolean;
 };
-export type EdicaoPisadaTela = {cenas: Cena[]; cta: {titulo: string; rodape: string; duracao: number}};
+export type EdicaoPisadaTela = {
+  cenas: Cena[];
+  cta: {titulo: string; rodape: string; duracao: number; botao?: string; icone?: string};
+  marca?: 'amoMeuPe' | 'centroAmputados' | 'redeEscoliose';
+  ganchoTopo?: boolean;
+};
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const T = 0.3; // transição
@@ -49,18 +54,18 @@ const Tarja: React.FC<{t: Texto; ordem: number; fim: number; topo?: boolean}> = 
   );
 };
 
-const Gancho: React.FC<{texto: string}> = ({texto}) => {
+const Gancho: React.FC<{texto: string; topo?: boolean}> = ({texto, topo}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const palavras = texto.split(' ');
   return (
-    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: 70, background: 'rgba(13,27,61,0.35)'}}>
+    <AbsoluteFill style={topo ? {justifyContent: 'flex-start', alignItems: 'center', padding: '220px 60px 0', background: 'linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0) 45%)'} : {justifyContent: 'center', alignItems: 'center', padding: 70, background: 'rgba(13,27,61,0.35)'}}>
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '6px 20px'}}>
         {palavras.map((p, k) => {
           const e = spring({frame: frame - k * 3, fps, config: {damping: 13, stiffness: 190}});
-          const destaque = /pé|percebe/i.test(p);
+          const destaque = /pé|percebe|medo|cair|rotina/i.test(p);
           return (
-            <span key={k} style={{fontFamily: fonte, fontWeight: 800, fontSize: 96, lineHeight: 1.08, color: destaque ? cores.azulClaro : '#fff', textShadow: '0 8px 30px rgba(0,0,0,0.6)', opacity: e, transform: `translateY(${interpolate(e, [0, 1], [50, 0])}px)`}}>
+            <span key={k} style={{fontFamily: fonte, fontWeight: 800, fontSize: topo ? 80 : 96, lineHeight: 1.08, color: destaque ? cores.azulClaro : '#fff', textShadow: '0 8px 30px rgba(0,0,0,0.6)', opacity: e, transform: `translateY(${interpolate(e, [0, 1], [50, 0])}px)`}}>
               {p}
             </span>
           );
@@ -152,7 +157,7 @@ const Mapa: React.FC<{dur: number}> = ({dur}) => {
   );
 };
 
-const CenaView: React.FC<{c: Cena; i: number}> = ({c, i}) => {
+const CenaView: React.FC<{c: Cena; i: number; ganchoTopo?: boolean}> = ({c, i, ganchoTopo}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const total = (c.dur + T) * fps;
@@ -181,7 +186,7 @@ const CenaView: React.FC<{c: Cena; i: number}> = ({c, i}) => {
   return (
     <AbsoluteFill style={{opacity: entra, transform: `scale(${interpolate(entra, [0, 1], [1.08, 1])})`}}>
       {fundo}
-      {c.gancho ? <Gancho texto={c.gancho} /> : null}
+      {c.gancho ? <Gancho texto={c.gancho} topo={ganchoTopo} /> : null}
       {(c.textos ?? []).map((t, k) => (
         <Sequence key={k} from={Math.round(t.em * fps)} durationInFrames={Math.round((c.dur + T - t.em) * fps)} layout="none">
           <Tarja t={t} ordem={k} fim={c.dur + T - t.em} topo={c.textoNoTopo} />
@@ -199,10 +204,11 @@ const Cta: React.FC<{cta: EdicaoPisadaTela['cta']}> = ({cta}) => {
   const b = spring({frame: frame - 8, fps, config: {damping: 11}});
   return (
     <AbsoluteFill style={{background: `linear-gradient(160deg, ${cores.azul}, ${cores.azulEscuro})`, justifyContent: 'center', alignItems: 'center', fontFamily: fonte, clipPath: `circle(${interpolate(e, [0, 1], [0, 150])}% at 50% 50%)`}}>
-      <div style={{fontSize: 120}}>👣</div>
+      <div style={{fontSize: 120}}>{cta.icone ?? '👣'}</div>
       <div style={{color: '#fff', fontWeight: 800, fontSize: 76, textAlign: 'center', maxWidth: 900, lineHeight: 1.08, marginTop: 20}}>{cta.titulo}</div>
-      <div style={{marginTop: 40, background: cores.azulClaro, color: '#fff', fontWeight: 800, fontSize: 52, padding: '18px 44px', borderRadius: 999, transform: `scale(${b})`}}>{marcaAtiva.handle}</div>
+      <div style={{marginTop: 40, background: cores.azulClaro, color: '#fff', fontWeight: 800, fontSize: 52, padding: '18px 44px', borderRadius: 999, transform: `scale(${b})`}}>{cta.botao ?? marcaAtiva.handle}</div>
       <div style={{marginTop: 28, color: '#fff', fontWeight: 700, fontSize: 38, opacity: 0.9}}>{cta.rodape}</div>
+      {cta.botao ? <div style={{marginTop: 18, color: '#fff', fontWeight: 700, fontSize: 34, opacity: 0.8}}>{marcaAtiva.handle}</div> : null}
     </AbsoluteFill>
   );
 };
@@ -219,7 +225,7 @@ const Som: React.FC<{arquivo: string; em: number; volume: number}> = ({arquivo, 
 export const duracaoPisadaTela = (e: EdicaoPisadaTela) => e.cenas.reduce((s, c) => s + c.dur, 0) + e.cta.duracao;
 
 export const PisadaTelaReel: React.FC<{edicao: EdicaoPisadaTela}> = ({edicao}) => {
-  aplicarMarca('amoMeuPe');
+  aplicarMarca(edicao.marca ?? 'amoMeuPe');
   const {fps} = useVideoConfig();
   let t = 0;
   const inicios = edicao.cenas.map((c) => {
@@ -234,7 +240,7 @@ export const PisadaTelaReel: React.FC<{edicao: EdicaoPisadaTela}> = ({edicao}) =
         const ini = i === 0 ? 0 : inicios[i] - T;
         return (
           <Sequence key={i} from={Math.round(ini * fps)} durationInFrames={Math.round((inicios[i] + c.dur - ini) * fps)}>
-            <CenaView c={c} i={i} />
+            <CenaView c={c} i={i} ganchoTopo={edicao.ganchoTopo} />
           </Sequence>
         );
       })}

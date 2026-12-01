@@ -1,0 +1,16 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {"tipo": "video", "arquivo": "media/autonomia/c187.mp4", "de": 10.0, "dur": 3.2, "gancho": "O medo de cair ou de não se adaptar trava a sua volta à rotina?"},
+  {"tipo": "video", "arquivo": "media/autonomia/c134.mp4", "de": 1.0, "dur": 3.0, "textos": [{"em": 0.2, "rotulo": "PROVA", "texto": "Encaixe ajustado à sua medida"}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c097.mp4", "de": 0.5, "dur": 3.0, "textos": [{"em": 0.2, "rotulo": "AJUSTE", "texto": "Alinhamento fino de cada componente"}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c081.mp4", "de": 10.0, "dur": 3.0, "textos": [{"em": 0.2, "rotulo": "EQUILÍBRIO", "texto": "Treino em superfície instável"}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c116.mp4", "de": 4.0, "dur": 3.0, "textos": [{"em": 0.2, "rotulo": "TREINO ASSISTIDO", "texto": "Cada passo com acompanhamento"}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c105.mp4", "de": 1.0, "dur": 3.0, "textos": [{"em": 0.2, "texto": "Cada corpo tem um ritmo e uma medida."}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c175.mp4", "de": 2.5, "dur": 2.0},
+  {"tipo": "video", "arquivo": "media/autonomia/c090.mp4", "de": 1.0, "dur": 3.5, "textos": [{"em": 0.2, "texto": "Nosso trabalho é garantir conforto, estabilidade e segurança em cada passo."}]},
+  {"tipo": "video", "arquivo": "media/autonomia/c187.mp4", "de": 20.0, "dur": 1.5}
+ ],
+ "cta": {"titulo": "Quer saber qual é a solução ideal para o seu caso?", "botao": "Saiba Mais", "rodape": "Agende sua avaliação com nossa equipe", "icone": "💚", "duracao": 4.8}
+}
