@@ -287,3 +287,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Stories misturados: 4 com espaço para figurinha (pergunta, 2 enquetes, link) e 6 prontos. Reels: Etapas até andar, Treinos que devolvem autonomia, Antes x depois.
 - Lote aprovado; finais entregues em out/lote_final.
 - Story 9: pediram desfocar o rosto do paciente e trocar a frase (estava pouco clara) para "Aprender a vestir a prótese sozinho faz parte do tratamento."
+- Desfoque: só no rosto (elipse suave), não um quadrado grande. Script em scratchpad borra3.py (detector + preenchimento + suavização).
