@@ -280,3 +280,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Roteiro da equipe (30 s): gancho no topo "O medo de cair...", processo 4 cortes de 3 s com rótulo (PROVA/AJUSTE/EQUILÍBRIO/TREINO ASSISTIDO), resultado com frases de empatia, CTA "Saiba Mais" (anúncio, não "link na bio").
 - Sem narração; a fala com fundo removido a equipe sobrepõe depois. Priorizar vídeos da pasta da Analice; NÃO repetir os clipes 022 (laser no encaixe) e 233.
 - Pediram frases no topo (todas as cenas), mais tempo no clipe do Berg e na rua final.
+- Aprovado na prévia 2; final entregue (reel_autonomia.mp4).
