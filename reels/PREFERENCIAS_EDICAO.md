@@ -288,3 +288,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Lote aprovado; finais entregues em out/lote_final.
 - Story 9: pediram desfocar o rosto do paciente e trocar a frase (estava pouco clara) para "Aprender a vestir a prótese sozinho faz parte do tratamento."
 - Desfoque: só no rosto (elipse suave), não um quadrado grande. Script em scratchpad borra3.py (detector + preenchimento + suavização).
+- Story 9 aprovado (v3) e final regerado.
