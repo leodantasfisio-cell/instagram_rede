@@ -1,0 +1,19 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c301_60.mp4",
+   "de": 0.0,
+   "dur": 8,
+   "gancho": "Qual sua maior dúvida sobre prótese?",
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

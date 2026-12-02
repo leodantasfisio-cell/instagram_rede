@@ -1,0 +1,105 @@
+{
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c146_80.mp4",
+   "de": 0.0,
+   "dur": 3.4,
+   "gancho": "Do primeiro atendimento ao primeiro passo",
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c146_130.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Avaliação do corpo e da marcha",
+     "rotulo": "01 · AVALIAÇÃO"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c271_10.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Medidas para um encaixe único",
+     "rotulo": "02 · MEDIDAS"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c276_10.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Encaixe de prova no corpo",
+     "rotulo": "03 · PROVA"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c283_10.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Ajuste fino dos componentes",
+     "rotulo": "04 · ALINHAMENTO"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c285_30.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Treino com acompanhamento",
+     "rotulo": "05 · TREINO"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c174_100.mp4",
+   "de": 0.0,
+   "dur": 3.5,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "De volta ao dia a dia",
+     "rotulo": "06 · AUTONOMIA"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "Seu primeiro passo começa com uma avaliação",
+  "botao": "Link na bio",
+  "rodape": "Agende sua avaliação gratuita",
+  "icone": "💚",
+  "duracao": 3.2
+ },
+ "marca": "centroAmputados",
+ "ganchoTopo": true
+}

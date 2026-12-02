@@ -1,0 +1,25 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c098_20.mp4",
+   "de": 0.0,
+   "dur": 7,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "A prótese é ajustada várias vezes até ficar certa.",
+     "rotulo": "AJUSTE FINO"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

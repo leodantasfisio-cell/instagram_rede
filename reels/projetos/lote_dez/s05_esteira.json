@@ -1,0 +1,25 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c122_100.mp4",
+   "de": 0.0,
+   "dur": 7,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Treino na esteira com análise em tempo real.",
+     "rotulo": "TECNOLOGIA"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c041_0.mp4",
+   "de": 0.0,
+   "dur": 7,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Cada peça é montada para um corpo só.",
+     "rotulo": "BASTIDORES"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

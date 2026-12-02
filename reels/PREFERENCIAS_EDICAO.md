@@ -281,3 +281,7 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Sem narração; a fala com fundo removido a equipe sobrepõe depois. Priorizar vídeos da pasta da Analice; NÃO repetir os clipes 022 (laser no encaixe) e 233.
 - Pediram frases no topo (todas as cenas), mais tempo no clipe do Berg e na rua final.
 - Aprovado na prévia 2; final entregue (reel_autonomia.mp4).
+
+### Lote: 10 Stories + 3 Reels sem narração (@centroamputadosrn)
+- Pedido: material das pastas dos pacientes + pasta raiz; NÃO repetir clipes entre os vídeos nem com os anteriores (evitar 022/039 laser, 233).
+- Stories misturados: 4 com espaço para figurinha (pergunta, 2 enquetes, link) e 6 prontos. Reels: Etapas até andar, Treinos que devolvem autonomia, Antes x depois.

@@ -1,0 +1,119 @@
+{
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c150_10.mp4",
+   "de": 0.0,
+   "dur": 3.2,
+   "gancho": "Cada treino tem um porquê",
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c150_45.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Equilíbrio e reação",
+     "rotulo": "TRAMPOLIM"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c248_30.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Força para sustentar o passo",
+     "rotulo": "ELÁSTICO"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c013_20.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Ritmo e simetria da passada",
+     "rotulo": "ESTEIRA"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c305_30.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Coordenação e mudança de direção",
+     "rotulo": "CONES"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c078_10.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Andar e pensar ao mesmo tempo",
+     "rotulo": "BOLA"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c088_5.mp4",
+   "de": 0.0,
+   "dur": 3.0,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Sentir o chão de novo",
+     "rotulo": "PLATAFORMA"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c033_400.mp4",
+   "de": 0.0,
+   "dur": 3.5,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "O objetivo final: autonomia",
+     "rotulo": "RUA"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "Treino pensado para o seu caso",
+  "botao": "Link na bio",
+  "rodape": "Agende sua avaliação gratuita",
+  "icone": "💚",
+  "duracao": 3.2
+ },
+ "marca": "centroAmputados",
+ "ganchoTopo": true
+}

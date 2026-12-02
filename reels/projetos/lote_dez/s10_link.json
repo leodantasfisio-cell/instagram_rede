@@ -1,0 +1,19 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c300_0.mp4",
+   "de": 0.0,
+   "dur": 4.3,
+   "gancho": "Agende sua avaliação",
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

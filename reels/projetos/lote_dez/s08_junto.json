@@ -1,0 +1,25 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c018_40.mp4",
+   "de": 0.0,
+   "dur": 7,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Você não caminha sozinho.",
+     "rotulo": "ACOMPANHAMENTO"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

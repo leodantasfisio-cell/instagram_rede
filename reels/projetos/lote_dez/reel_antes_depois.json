@@ -1,0 +1,105 @@
+{
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c062_50.mp4",
+   "de": 0.0,
+   "dur": 3.2,
+   "gancho": "Do apoio total ao passo com confiança",
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c062_200.mp4",
+   "de": 0.0,
+   "dur": 2.8,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Primeiros passos nas barras",
+     "rotulo": "ANTES"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c119_330.mp4",
+   "de": 0.0,
+   "dur": 3.2,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Caminhando com segurança",
+     "rotulo": "DEPOIS"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c290_20.mp4",
+   "de": 0.0,
+   "dur": 2.8,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Aprendendo a confiar na prótese",
+     "rotulo": "ANTES"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c291_20.mp4",
+   "de": 0.0,
+   "dur": 3.2,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Saindo das barras",
+     "rotulo": "DEPOIS"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c200_10.mp4",
+   "de": 0.0,
+   "dur": 2.8,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Apoio nas mãos",
+     "rotulo": "ANTES"
+    }
+   ],
+   "textoNoTopo": true
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c209_100.mp4",
+   "de": 0.0,
+   "dur": 3.2,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Mais firmeza a cada passo",
+     "rotulo": "DEPOIS"
+    }
+   ],
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "Cada evolução começa com uma avaliação",
+  "botao": "Link na bio",
+  "rodape": "Agende sua avaliação gratuita",
+  "icone": "💚",
+  "duracao": 3.2
+ },
+ "marca": "centroAmputados",
+ "ganchoTopo": true
+}

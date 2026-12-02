@@ -1,0 +1,19 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c012_30.mp4",
+   "de": 0.0,
+   "dur": 8,
+   "gancho": "Você treinaria em cima de um trampolim?",
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}

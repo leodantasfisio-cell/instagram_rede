@@ -9,6 +9,19 @@ import autoridadeJson from '../projetos/autoridade/edicao.json';
 import escAdultoJson from '../projetos/escadulto/edicao.json';
 import pisTelaJson from '../projetos/pisada_tela/edicao.json';
 import autonomiaJson from '../projetos/autonomia/edicao.json';
+import lote_reel_antes_depois from '../projetos/lote_dez/reel_antes_depois.json';
+import lote_reel_etapas from '../projetos/lote_dez/reel_etapas.json';
+import lote_reel_treinos from '../projetos/lote_dez/reel_treinos.json';
+import lote_s01_pergunta from '../projetos/lote_dez/s01_pergunta.json';
+import lote_s02_ajuste from '../projetos/lote_dez/s02_ajuste.json';
+import lote_s03_oficina from '../projetos/lote_dez/s03_oficina.json';
+import lote_s04_enquete from '../projetos/lote_dez/s04_enquete.json';
+import lote_s05_esteira from '../projetos/lote_dez/s05_esteira.json';
+import lote_s06_postura from '../projetos/lote_dez/s06_postura.json';
+import lote_s07_enquete from '../projetos/lote_dez/s07_enquete.json';
+import lote_s08_junto from '../projetos/lote_dez/s08_junto.json';
+import lote_s09_colocar from '../projetos/lote_dez/s09_colocar.json';
+import lote_s10_link from '../projetos/lote_dez/s10_link.json';
 import {PisadaTelaReel, EdicaoPisadaTela, duracaoPisadaTela} from './PisadaTela';
 import {DivididoReel, EdicaoDividido} from './Dividido';
 import pisadaJson from '../projetos/pisada/edicao.json';
@@ -85,6 +98,123 @@ export const Root: React.FC = () => (
         sub: 'de diferença entre as pernas',
         etiqueta: 'Órtese sob medida',
       }}
+    />
+    <Composition
+      id="Lote-reel-antes-depois"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_reel_antes_depois as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_reel_antes_depois as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-reel-etapas"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_reel_etapas as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_reel_etapas as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-reel-treinos"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_reel_treinos as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_reel_treinos as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s01-pergunta"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s01_pergunta as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s01_pergunta as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s02-ajuste"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s02_ajuste as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s02_ajuste as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s03-oficina"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s03_oficina as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s03_oficina as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s04-enquete"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s04_enquete as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s04_enquete as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s05-esteira"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s05_esteira as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s05_esteira as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s06-postura"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s06_postura as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s06_postura as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s07-enquete"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s07_enquete as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s07_enquete as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s08-junto"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s08_junto as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s08_junto as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s09-colocar"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s09_colocar as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s09_colocar as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Lote-s10-link"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(lote_s10_link as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: lote_s10_link as unknown as EdicaoPisadaTela}}
     />
     <Composition
       id="Autonomia"

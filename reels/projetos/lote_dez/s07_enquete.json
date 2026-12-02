@@ -1,0 +1,19 @@
+{
+ "marca": "centroAmputados",
+ "ganchoTopo": true,
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/lote/c251_30.mp4",
+   "de": 0.0,
+   "dur": 8,
+   "gancho": "Força também é reabilitação?",
+   "textoNoTopo": true
+  }
+ ],
+ "cta": {
+  "titulo": "",
+  "rodape": "",
+  "duracao": 0
+ }
+}
