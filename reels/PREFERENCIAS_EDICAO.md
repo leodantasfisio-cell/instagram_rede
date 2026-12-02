@@ -285,3 +285,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 ### Lote: 10 Stories + 3 Reels sem narração (@centroamputadosrn)
 - Pedido: material das pastas dos pacientes + pasta raiz; NÃO repetir clipes entre os vídeos nem com os anteriores (evitar 022/039 laser, 233).
 - Stories misturados: 4 com espaço para figurinha (pergunta, 2 enquetes, link) e 6 prontos. Reels: Etapas até andar, Treinos que devolvem autonomia, Antes x depois.
+- Lote aprovado; finais entregues em out/lote_final.
