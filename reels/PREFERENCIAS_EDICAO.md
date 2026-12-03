@@ -289,3 +289,7 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Story 9: pediram desfocar o rosto do paciente e trocar a frase (estava pouco clara) para "Aprender a vestir a prótese sozinho faz parte do tratamento."
 - Desfoque: só no rosto (elipse suave), não um quadrado grande. Script em scratchpad borra3.py (detector + preenchimento + suavização).
 - Story 9 aprovado (v3) e final regerado.
+
+### Rede Escoliose: Stories do novo site (Claude Design)
+- Feito no Claude Design (canvas https://claude.ai/artifact/UE8WcUwyX8fqRZ2ZKLHPjJ), 5 stories 1080×1920.
+- Visual pedido: o da página da escoliose do site do Instituto (azul-marinho #061638, ciano #5fd0dc, cinza-claro #edf3f7, fonte Urbanist, cartões brancos arredondados), com fotos do próprio site.
