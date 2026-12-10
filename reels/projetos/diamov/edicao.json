@@ -1,0 +1,316 @@
+{
+ "fps": 30,
+ "marca": "centroAmputados",
+ "video": [
+  {
+   "arquivo": "media/diamov/fala1440.mp4",
+   "de": 7.1,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 6.200000000000001,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 1.2,
+   "velocidade": 1.0,
+   "em": 6.200000000000001,
+   "duracao": 0.78,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 6.3,
+   "velocidade": 1.0,
+   "em": 6.980000000000001,
+   "duracao": 3.1000000000000005,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/diamov/c009.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 10.080000000000002,
+   "duracao": 2.7250000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c008.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 12.805000000000003,
+   "duracao": 2.7250000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c014.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 15.530000000000003,
+   "duracao": 3.1499999999999986,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c031.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 18.68,
+   "duracao": 2.7750000000000004,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c017.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 21.455,
+   "duracao": 2.7750000000000004,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c005.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 24.23,
+   "duracao": 1.75,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c012.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 25.98,
+   "duracao": 1.75,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c032.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 27.73,
+   "duracao": 1.75,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c071.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 29.48,
+   "duracao": 2.3500000000000014,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c072.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 31.830000000000002,
+   "duracao": 2.3500000000000014,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c004.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 34.18000000000001,
+   "duracao": 1.9499999999999993,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/c030.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 36.13000000000001,
+   "duracao": 1.9499999999999993,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 45.0,
+   "velocidade": 1.0,
+   "em": 38.080000000000005,
+   "duracao": 16.9,
+   "volume": 1
+  }
+ ],
+ "audio": [
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 10.9,
+   "velocidade": 1.0,
+   "em": 10.080000000000002,
+   "duracao": 5.450000000000001
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 16.35,
+   "velocidade": 1.0,
+   "em": 15.530000000000003,
+   "duracao": 3.1499999999999986
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 20.5,
+   "velocidade": 1.0,
+   "em": 18.68,
+   "duracao": 5.550000000000001
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 26.05,
+   "velocidade": 1.0,
+   "em": 24.23,
+   "duracao": 5.25
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 32.3,
+   "velocidade": 1.0,
+   "em": 29.48,
+   "duracao": 4.700000000000003
+  },
+  {
+   "arquivo": "media/diamov/fala1441.mp4",
+   "de": 39.5,
+   "velocidade": 1.0,
+   "em": 34.18000000000001,
+   "duracao": 3.8999999999999986
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "pilula",
+   "em": 4.6,
+   "duracao": 1.6,
+   "texto": "SEXTA-FEIRA|Dia oficial do movimento",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 16.28,
+   "duracao": 2.4,
+   "texto": "O resultado vem do treino",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 25.58,
+   "duracao": 3.9,
+   "texto": "Marcha",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 26.64,
+   "duracao": 2.84,
+   "texto": "Equilíbrio",
+   "ordem": 1
+  },
+  {
+   "tipo": "pilula",
+   "em": 27.54,
+   "duracao": 1.94,
+   "texto": "Confiança",
+   "ordem": 2
+  },
+  {
+   "tipo": "pilula",
+   "em": 30.78,
+   "duracao": 3.4,
+   "texto": "Ajustes em tempo real",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 37.08,
+   "duracao": 1.0,
+   "texto": "De volta à rotina",
+   "ordem": 0
+  }
+ ],
+ "blocos": [
+  {
+   "id": "abre",
+   "em": 0.0,
+   "duracao": 6.200000000000001,
+   "painel": null
+  },
+  {
+   "id": "abre2",
+   "em": 6.200000000000001,
+   "duracao": 0.78,
+   "painel": null
+  },
+  {
+   "id": "abre3",
+   "em": 6.980000000000001,
+   "duracao": 3.1000000000000005,
+   "painel": null
+  },
+  {
+   "id": "medida",
+   "em": 10.080000000000002,
+   "duracao": 5.450000000000001,
+   "painel": null
+  },
+  {
+   "id": "treino",
+   "em": 15.530000000000003,
+   "duracao": 3.1499999999999986,
+   "painel": null
+  },
+  {
+   "id": "reune",
+   "em": 18.68,
+   "duracao": 5.550000000000001,
+   "painel": null
+  },
+  {
+   "id": "marcha",
+   "em": 24.23,
+   "duracao": 5.25,
+   "painel": null
+  },
+  {
+   "id": "ajuste",
+   "em": 29.48,
+   "duracao": 4.700000000000003,
+   "painel": null
+  },
+  {
+   "id": "rotina",
+   "em": 34.18000000000001,
+   "duracao": 3.8999999999999986,
+   "painel": null
+  },
+  {
+   "id": "convite",
+   "em": 38.080000000000005,
+   "duracao": 16.9,
+   "painel": null
+  }
+ ],
+ "cta": {
+  "titulo": "Conheça nosso laboratório",
+  "botao": "Link na bio",
+  "rodape": "Ortorio Cidade Verde · toda sexta, dia do movimento",
+  "duracao": 3.0
+ },
+ "duracaoFala": 54.98,
+ "legendas": [],
+ "palavrasChave": [],
+ "impactos": [],
+ "trilha": null,
+ "semWhoosh": true,
+ "estiloTexto": "pro"
+}

@@ -293,3 +293,7 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 ### Rede Escoliose: Stories do novo site (Claude Design)
 - Feito no Claude Design (canvas https://claude.ai/artifact/UE8WcUwyX8fqRZ2ZKLHPjJ), 5 stories 1080×1920.
 - Visual pedido: o da página da escoliose do site do Instituto (azul-marinho #061638, ciano #5fd0dc, cinza-claro #edf3f7, fonte Urbanist, cartões brancos arredondados), com fotos do próprio site.
+
+### Centro: "Sexta-feira, dia oficial do movimento" (fala do Léo + dia a dia)
+- Pedido: começar com ele falando, depois só a voz com imagens do dia a dia do centro (pasta raiz + Jefferson + NOV26), sem repetir clipes; volta à câmera no convite final. Sem legenda, só frases curtas (estilo pro). Sem whoosh.
+- Evitar clipes já editados com texto queimado (ex.: tour com legendas) e locais fora do centro.
