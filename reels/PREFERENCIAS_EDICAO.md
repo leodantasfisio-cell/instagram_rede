@@ -298,3 +298,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Pedido: começar com ele falando, depois só a voz com imagens do dia a dia do centro (pasta raiz + Jefferson + NOV26), sem repetir clipes; volta à câmera no convite final. Sem legenda, só frases curtas (estilo pro). Sem whoosh.
 - Evitar clipes já editados com texto queimado (ex.: tour com legendas) e locais fora do centro.
 - Ajustes: card só quando ele fala "dia oficial do movimento"; no lugar de objeto (encaixe na mão) preferir PESSOAS.
+- Aprovado na prévia 3; final entregue (reel_dia_movimento.mp4).
