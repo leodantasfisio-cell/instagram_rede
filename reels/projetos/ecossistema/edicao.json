@@ -1,0 +1,397 @@
+{
+ "fps": 30,
+ "marca": "redeEscoliose",
+ "video": [
+  {
+   "arquivo": "media/escv/raio.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 3.8,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/m9230.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 3.8,
+   "duracao": 3.45,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/m9238.mp4",
+   "de": 1,
+   "velocidade": 1.0,
+   "em": 7.25,
+   "duracao": 4.074999999999999,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/m9241.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 11.325,
+   "duracao": 4.074999999999999,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g151.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 15.399999999999999,
+   "duracao": 4.0375000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g152.mp4",
+   "de": 8,
+   "velocidade": 1.0,
+   "em": 19.4375,
+   "duracao": 4.0375000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g213.mp4",
+   "de": 6,
+   "velocidade": 1.0,
+   "em": 23.475,
+   "duracao": 4.0375000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g163.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 27.512500000000003,
+   "duracao": 4.0375000000000005,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g185.mp4",
+   "de": 4,
+   "velocidade": 1.0,
+   "em": 31.55,
+   "duracao": 3.0,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g193.mp4",
+   "de": 4,
+   "velocidade": 1.0,
+   "em": 34.55,
+   "duracao": 3.0,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g195.mp4",
+   "de": 4,
+   "velocidade": 1.0,
+   "em": 37.55,
+   "duracao": 3.0,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g020.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 40.55,
+   "duracao": 3.0,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g049.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 43.55,
+   "duracao": 3.0,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g206.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 46.55,
+   "duracao": 2.900000000000002,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g226.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 49.45,
+   "duracao": 2.900000000000002,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g038.mp4",
+   "de": 3,
+   "velocidade": 1.0,
+   "em": 52.35,
+   "duracao": 4.174999999999997,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g131.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 56.525,
+   "duracao": 4.174999999999997,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g141.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 60.699999999999996,
+   "duracao": 3.230000000000004,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g144.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 63.93,
+   "duracao": 3.230000000000004,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g140.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 67.16,
+   "duracao": 3.230000000000004,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g104.mp4",
+   "de": 3,
+   "velocidade": 1.0,
+   "em": 70.39000000000001,
+   "duracao": 2.3500000000000014,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g224.mp4",
+   "de": 10,
+   "velocidade": 1.0,
+   "em": 72.74000000000001,
+   "duracao": 2.3500000000000014,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 139.7,
+   "velocidade": 1.0,
+   "em": 75.09000000000002,
+   "duracao": 9.800000000000011,
+   "volume": 1
+  }
+ ],
+ "audio": [
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 10.8,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 7.25
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 19.6,
+   "velocidade": 1.0,
+   "em": 7.25,
+   "duracao": 8.149999999999999
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 29.2,
+   "velocidade": 1.0,
+   "em": 15.399999999999999,
+   "duracao": 16.150000000000002
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 47.0,
+   "velocidade": 1.0,
+   "em": 31.55,
+   "duracao": 15.0
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 62.9,
+   "velocidade": 1.0,
+   "em": 46.55,
+   "duracao": 5.800000000000004
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 69.7,
+   "velocidade": 1.0,
+   "em": 52.35,
+   "duracao": 8.349999999999994
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 78.6,
+   "velocidade": 1.0,
+   "em": 60.699999999999996,
+   "duracao": 9.690000000000012
+  },
+  {
+   "arquivo": "media/escv/fala.mp4",
+   "de": 92.6,
+   "velocidade": 1.0,
+   "em": 70.39000000000001,
+   "duracao": 4.700000000000003
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "pilula",
+   "em": 5.4,
+   "duracao": 1.85,
+   "texto": "SEM CIRURGIA|De 40° para 5°",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 12.55,
+   "duracao": 2.85,
+   "texto": "PLANEJAMENTO|Fisioterapeuta na ponta",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 19.8,
+   "duracao": 11.75,
+   "texto": "MUITOS COLEGAS|Ainda deixam de atender escoliose",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 34.95,
+   "duracao": 11.6,
+   "texto": "ECOSSISTEMA|Colete 3D + o acompanhamento que você já faz",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 48.75,
+   "duracao": 3.6,
+   "texto": "Você não precisa carregar o caso sozinho",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 54.55,
+   "duracao": 6.15,
+   "texto": "JANEIRO|Reunião científica fechada",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 73.19,
+   "duracao": 1.9,
+   "texto": "SUPORTE TÉCNICO|Completo",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 82.39,
+   "duracao": 2.5,
+   "texto": "COMENTE|ECOSSISTEMA",
+   "ordem": 0
+  }
+ ],
+ "blocos": [
+  {
+   "id": "gancho",
+   "em": 0.0,
+   "duracao": 7.25,
+   "painel": null
+  },
+  {
+   "id": "plano",
+   "em": 7.25,
+   "duracao": 8.149999999999999,
+   "painel": null
+  },
+  {
+   "id": "colegas",
+   "em": 15.399999999999999,
+   "duracao": 16.150000000000002,
+   "painel": null
+  },
+  {
+   "id": "eco",
+   "em": 31.55,
+   "duracao": 15.0,
+   "painel": null
+  },
+  {
+   "id": "sozinho",
+   "em": 46.55,
+   "duracao": 5.800000000000004,
+   "painel": null
+  },
+  {
+   "id": "reuniao",
+   "em": 52.35,
+   "duracao": 8.349999999999994,
+   "painel": null
+  },
+  {
+   "id": "mostrar",
+   "em": 60.699999999999996,
+   "duracao": 9.690000000000012,
+   "painel": null
+  },
+  {
+   "id": "suporte",
+   "em": 70.39000000000001,
+   "duracao": 4.700000000000003,
+   "painel": null
+  },
+  {
+   "id": "cta",
+   "em": 75.09000000000002,
+   "duracao": 9.800000000000011,
+   "painel": null
+  }
+ ],
+ "cta": {
+  "titulo": "Comente ECOSSISTEMA",
+  "botao": "Receba o convite",
+  "rodape": "Reunião científica · janeiro 2027",
+  "duracao": 3.0
+ },
+ "duracaoFala": 84.89,
+ "legendas": [],
+ "palavrasChave": [],
+ "impactos": [],
+ "trilha": null,
+ "semWhoosh": true,
+ "estiloTexto": "pro"
+}

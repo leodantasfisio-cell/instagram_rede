@@ -1,0 +1,244 @@
+{
+ "titulo": "Escoliose e o seu ecossistema (convite fisioterapeutas)",
+ "marca": "redeEscoliose",
+ "pasta": "media/escv",
+ "velocidadeFala": 1.0,
+ "legendas": false,
+ "semWhoosh": true,
+ "estiloTexto": "pro",
+ "_obs": "Só a voz com imagens; o Léo aparece apenas no CTA final. Caso Manoela 40°→5°.",
+ "blocos": [
+  {
+   "id": "gancho",
+   "voz": {
+    "arquivo": "fala",
+    "de": 10.8,
+    "ate": 18.05
+   },
+   "imagens": [
+    {
+     "arquivo": "raio",
+     "de": 0,
+     "duracao": 3.8
+    },
+    {
+     "arquivo": "m9230",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "SEM CIRURGIA|De 40° para 5°",
+     "em": 16.2
+    }
+   ]
+  },
+  {
+   "id": "plano",
+   "voz": {
+    "arquivo": "fala",
+    "de": 19.6,
+    "ate": 27.75
+   },
+   "imagens": [
+    {
+     "arquivo": "m9238",
+     "de": 1
+    },
+    {
+     "arquivo": "m9241",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "PLANEJAMENTO|Fisioterapeuta na ponta",
+     "em": 24.9
+    }
+   ]
+  },
+  {
+   "id": "colegas",
+   "voz": {
+    "arquivo": "fala",
+    "de": 29.2,
+    "ate": 45.35
+   },
+   "imagens": [
+    {
+     "arquivo": "g151",
+     "de": 0
+    },
+    {
+     "arquivo": "g152",
+     "de": 8
+    },
+    {
+     "arquivo": "g213",
+     "de": 6
+    },
+    {
+     "arquivo": "g163",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "MUITOS COLEGAS|Ainda deixam de atender escoliose",
+     "em": 33.6
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "voz": {
+    "arquivo": "fala",
+    "de": 47.0,
+    "ate": 62.0
+   },
+   "imagens": [
+    {
+     "arquivo": "g185",
+     "de": 4
+    },
+    {
+     "arquivo": "g193",
+     "de": 4
+    },
+    {
+     "arquivo": "g195",
+     "de": 4
+    },
+    {
+     "arquivo": "g020",
+     "de": 0
+    },
+    {
+     "arquivo": "g049",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "ECOSSISTEMA|Colete 3D + o acompanhamento que você já faz",
+     "em": 50.4
+    }
+   ]
+  },
+  {
+   "id": "sozinho",
+   "voz": {
+    "arquivo": "fala",
+    "de": 62.9,
+    "ate": 68.7
+   },
+   "imagens": [
+    {
+     "arquivo": "g206",
+     "de": 2
+    },
+    {
+     "arquivo": "g226",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "Você não precisa carregar o caso sozinho",
+     "em": 65.1
+    }
+   ]
+  },
+  {
+   "id": "reuniao",
+   "voz": {
+    "arquivo": "fala",
+    "de": 69.7,
+    "ate": 78.05
+   },
+   "imagens": [
+    {
+     "arquivo": "g038",
+     "de": 3
+    },
+    {
+     "arquivo": "g131",
+     "de": 2
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "JANEIRO|Reunião científica fechada",
+     "em": 71.9
+    }
+   ]
+  },
+  {
+   "id": "mostrar",
+   "voz": {
+    "arquivo": "fala",
+    "de": 78.6,
+    "ate": 88.29
+   },
+   "imagens": [
+    {
+     "arquivo": "g141",
+     "de": 2
+    },
+    {
+     "arquivo": "g144",
+     "de": 0
+    },
+    {
+     "arquivo": "g140",
+     "de": 0
+    }
+   ]
+  },
+  {
+   "id": "suporte",
+   "voz": {
+    "arquivo": "fala",
+    "de": 92.6,
+    "ate": 97.3
+   },
+   "imagens": [
+    {
+     "arquivo": "g104",
+     "de": 3
+    },
+    {
+     "arquivo": "g224",
+     "de": 10
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "SUPORTE TÉCNICO|Completo",
+     "em": 95.4
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "fala": {
+    "arquivo": "fala",
+    "de": 139.7,
+    "ate": 149.5
+   },
+   "pilulas": [
+    {
+     "texto": "COMENTE|ECOSSISTEMA",
+     "em": 147.0
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "titulo": "Comente ECOSSISTEMA",
+  "botao": "Receba o convite",
+  "rodape": "Reunião científica · janeiro 2027",
+  "duracao": 3.0
+ },
+ "clipes": {}
+}

@@ -10,6 +10,7 @@ import escAdultoJson from '../projetos/escadulto/edicao.json';
 import pisTelaJson from '../projetos/pisada_tela/edicao.json';
 import autonomiaJson from '../projetos/autonomia/edicao.json';
 import diamovJson from '../projetos/diamov/edicao.json';
+import ecoJson from '../projetos/ecossistema/edicao.json';
 import lote_reel_antes_depois from '../projetos/lote_dez/reel_antes_depois.json';
 import lote_reel_etapas from '../projetos/lote_dez/reel_etapas.json';
 import lote_reel_treinos from '../projetos/lote_dez/reel_treinos.json';
@@ -216,6 +217,15 @@ export const Root: React.FC = () => (
       fps={30}
       durationInFrames={Math.round(duracaoPisadaTela(lote_s10_link as unknown as EdicaoPisadaTela) * 30)}
       defaultProps={{edicao: lote_s10_link as unknown as EdicaoPisadaTela}}
+    />
+    <Composition
+      id="Ecossistema"
+      component={Montagem}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(((ecoJson as EdicaoMontagem).duracaoFala + (ecoJson as EdicaoMontagem).cta.duracao) * 30)}
+      defaultProps={{edicao: ecoJson as unknown as EdicaoMontagem}}
     />
     <Composition
       id="DiaMov"

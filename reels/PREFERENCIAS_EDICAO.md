@@ -299,3 +299,9 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Evitar clipes já editados com texto queimado (ex.: tour com legendas) e locais fora do centro.
 - Ajustes: card só quando ele fala "dia oficial do movimento"; no lugar de objeto (encaixe na mão) preferir PESSOAS.
 - Aprovado na prévia 3; final entregue (reel_dia_movimento.mp4).
+
+## Ecossistema — convite para fisioterapeutas (@rede_escoliose_rn, dez/2026)
+- Pedido: "só a voz e vídeos passando, só apareço no final, no CTA". Léo na câmera apenas no convite final (comenta ECOSSISTEMA).
+- Público é profissional (fisioterapeutas/pilates): abre com o caso real 40°→5° (raio-X da Manoela + vídeo dela com o colete).
+- Tirados: pausas longas, tropeço na frase "integrar esse perfil" e as tomadas repetidas do CTA (ficou a última, mais limpa).
+- Mesmo estilo do "dia do movimento": tarjas brancas "RÓTULO|frase", sem legenda, sem whoosh.
