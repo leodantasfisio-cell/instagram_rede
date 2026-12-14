@@ -3,20 +3,20 @@
  "marca": "redeEscoliose",
  "video": [
   {
-   "arquivo": "media/escv/raio.mp4",
+   "arquivo": "media/escv/m9230.mp4",
    "de": 0,
    "velocidade": 1.0,
    "em": 0.0,
-   "duracao": 3.8,
+   "duracao": 5.0,
    "volume": 0,
    "congelar": false
   },
   {
-   "arquivo": "media/escv/m9230.mp4",
+   "arquivo": "media/escv/raio.mp4",
    "de": 0,
    "velocidade": 1.0,
-   "em": 3.8,
-   "duracao": 3.45,
+   "em": 5.0,
+   "duracao": 2.25,
    "volume": 0,
    "congelar": false
   },
@@ -156,8 +156,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g141.mp4",
-   "de": 2,
+   "arquivo": "media/escv/g211.mp4",
+   "de": 4,
    "velocidade": 1.0,
    "em": 60.699999999999996,
    "duracao": 3.230000000000004,
@@ -165,7 +165,7 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g144.mp4",
+   "arquivo": "media/escv/g155.mp4",
    "de": 0,
    "velocidade": 1.0,
    "em": 63.93,
@@ -174,8 +174,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g140.mp4",
-   "de": 0,
+   "arquivo": "media/escv/g209.mp4",
+   "de": 3,
    "velocidade": 1.0,
    "em": 67.16,
    "duracao": 3.230000000000004,

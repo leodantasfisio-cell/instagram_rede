@@ -305,3 +305,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Público é profissional (fisioterapeutas/pilates): abre com o caso real 40°→5° (raio-X da Manoela + vídeo dela com o colete).
 - Tirados: pausas longas, tropeço na frase "integrar esse perfil" e as tomadas repetidas do CTA (ficou a última, mais limpa).
 - Mesmo estilo do "dia do movimento": tarjas brancas "RÓTULO|frase", sem legenda, sem whoosh.
+- Prévia 2: não gostou da entrada com o raio-X ocupando a abertura; preferiu começar pelo vídeo da paciente e o raio-X só como flash no "5 graus" (sem fundo desfocado, fundo da marca). Pediu para não mostrar sensor de pressão/notebook do monitor de pressão.

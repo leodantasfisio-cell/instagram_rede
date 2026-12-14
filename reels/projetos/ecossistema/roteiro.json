@@ -17,12 +17,12 @@
    },
    "imagens": [
     {
-     "arquivo": "raio",
+     "arquivo": "m9230",
      "de": 0,
-     "duracao": 3.8
+     "duracao": 5.0
     },
     {
-     "arquivo": "m9230",
+     "arquivo": "raio",
      "de": 0
     }
    ],
@@ -182,16 +182,16 @@
    },
    "imagens": [
     {
-     "arquivo": "g141",
-     "de": 2
+     "arquivo": "g211",
+     "de": 4
     },
     {
-     "arquivo": "g144",
+     "arquivo": "g155",
      "de": 0
     },
     {
-     "arquivo": "g140",
-     "de": 0
+     "arquivo": "g209",
+     "de": 3
     }
    ]
   },
