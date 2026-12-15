@@ -1,0 +1,267 @@
+{
+ "fps": 30,
+ "marca": "redeEscoliose",
+ "video": [
+  {
+   "arquivo": "media/escv/g134.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 2.6849999999999996,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g129.mp4",
+   "de": 1,
+   "velocidade": 1.0,
+   "em": 2.6849999999999996,
+   "duracao": 2.6849999999999996,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g221.mp4",
+   "de": 5,
+   "velocidade": 1.0,
+   "em": 5.369999999999999,
+   "duracao": 2.8975,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g080.mp4",
+   "de": 10,
+   "velocidade": 1.0,
+   "em": 8.267499999999998,
+   "duracao": 2.8975,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g050.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 11.165,
+   "duracao": 2.8975,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g062.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 14.0625,
+   "duracao": 2.8975,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g182.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 16.96,
+   "duracao": 2.910000000000002,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g189.mp4",
+   "de": 1,
+   "velocidade": 1.0,
+   "em": 19.870000000000005,
+   "duracao": 2.910000000000002,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g159.mp4",
+   "de": 5,
+   "velocidade": 1.0,
+   "em": 22.780000000000005,
+   "duracao": 1.8333333333333333,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g160.mp4",
+   "de": 10,
+   "velocidade": 1.0,
+   "em": 24.613333333333337,
+   "duracao": 1.8333333333333333,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g019.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 26.44666666666667,
+   "duracao": 1.8333333333333333,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/raio2.mp4",
+   "de": 0,
+   "velocidade": 1.0,
+   "em": 28.280000000000005,
+   "duracao": 2.3,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g093.mp4",
+   "de": 15,
+   "velocidade": 1.0,
+   "em": 30.580000000000005,
+   "duracao": 2.3,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g076.mp4",
+   "de": 5,
+   "velocidade": 1.0,
+   "em": 32.88,
+   "duracao": 2.5500000000000016,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/g203.mp4",
+   "de": 3,
+   "velocidade": 1.0,
+   "em": 35.43000000000001,
+   "duracao": 2.5500000000000016,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 54.0,
+   "velocidade": 1.0,
+   "em": 37.980000000000004,
+   "duracao": 25.349999999999994,
+   "volume": 1
+  }
+ ],
+ "audio": [
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 9.46,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 5.369999999999999
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 15.79,
+   "velocidade": 1.0,
+   "em": 5.369999999999999,
+   "duracao": 11.59
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 27.99,
+   "velocidade": 1.0,
+   "em": 16.96,
+   "duracao": 5.820000000000004
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 35.24,
+   "velocidade": 1.0,
+   "em": 22.780000000000005,
+   "duracao": 5.5
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 42.22,
+   "velocidade": 1.0,
+   "em": 28.280000000000005,
+   "duracao": 9.700000000000003
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "pilula",
+   "em": 1.94,
+   "duracao": 3.43,
+   "texto": "2026|Não foi um ano simples",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 24.44,
+   "duracao": 3.84,
+   "texto": "COMPROMISSO|E técnica caminhando juntos",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 29.26,
+   "duracao": 8.72,
+   "texto": "ÂNGULOS DE COBB|Regredindo",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 56.28,
+   "duracao": 7.05,
+   "texto": "2027|Lutando por cada grau de evolução",
+   "ordem": 0
+  }
+ ],
+ "blocos": [
+  {
+   "id": "abre",
+   "em": 0.0,
+   "duracao": 5.369999999999999,
+   "painel": null
+  },
+  {
+   "id": "batalhas",
+   "em": 5.369999999999999,
+   "duracao": 11.59,
+   "painel": null
+  },
+  {
+   "id": "rotina",
+   "em": 16.96,
+   "duracao": 5.820000000000004,
+   "painel": null
+  },
+  {
+   "id": "tecnica",
+   "em": 22.780000000000005,
+   "duracao": 5.5,
+   "painel": null
+  },
+  {
+   "id": "evolucao",
+   "em": 28.280000000000005,
+   "duracao": 9.700000000000003,
+   "painel": null
+  },
+  {
+   "id": "obrigado",
+   "em": 37.980000000000004,
+   "duracao": 25.349999999999994,
+   "painel": null
+  }
+ ],
+ "cta": {
+  "titulo": "Contem com a gente",
+  "botao": "Tamo junto",
+  "rodape": "Rede Escoliose RN · obrigado por 2026",
+  "duracao": 3.0
+ },
+ "duracaoFala": 63.33,
+ "legendas": [],
+ "palavrasChave": [],
+ "impactos": [],
+ "trilha": null,
+ "semWhoosh": true,
+ "estiloTexto": "pro"
+}

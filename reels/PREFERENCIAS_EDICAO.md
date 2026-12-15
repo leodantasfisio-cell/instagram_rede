@@ -307,3 +307,8 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Mesmo estilo do "dia do movimento": tarjas brancas "RÓTULO|frase", sem legenda, sem whoosh.
 - Prévia 2: não gostou da entrada com o raio-X ocupando a abertura; preferiu começar pelo vídeo da paciente e o raio-X só como flash no "5 graus" (sem fundo desfocado, fundo da marca). Pediu para não mostrar sensor de pressão/notebook do monitor de pressão.
 - Aprovado na prévia 2; final gerado (reel_ecossistema.mp4).
+
+## Fim de ano 2026 (@rede_escoliose_rn, dez/2026)
+- Mesmo esquema: só voz + imagens; Léo aparece na câmera a partir de "Obrigado a cada pai…" (escolha dele, ~25 s finais).
+- Poucas tarjas (2026 / compromisso / ângulos de Cobb / 2027), sem trilha, sem legenda. Tirado o "dá pra eu ler? posso?" do começo.
+- Evitar clipes do Drive que já têm texto queimado (ex.: "Luta contra a escoliose", "Caso de hipercifose").

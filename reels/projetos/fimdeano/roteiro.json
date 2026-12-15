@@ -1,0 +1,163 @@
+{
+ "titulo": "Fim de ano 2026",
+ "marca": "redeEscoliose",
+ "pasta": "media/escv",
+ "velocidadeFala": 1.0,
+ "legendas": false,
+ "semWhoosh": true,
+ "estiloTexto": "pro",
+ "_obs": "Só voz e imagens; Léo aparece a partir de 'Obrigado a cada pai…'.",
+ "blocos": [
+  {
+   "id": "abre",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 9.46,
+    "ate": 14.83
+   },
+   "imagens": [
+    {
+     "arquivo": "g134",
+     "de": 2
+    },
+    {
+     "arquivo": "g129",
+     "de": 1
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "2026|Não foi um ano simples",
+     "em": 11.4
+    }
+   ]
+  },
+  {
+   "id": "batalhas",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 15.79,
+    "ate": 27.38
+   },
+   "imagens": [
+    {
+     "arquivo": "g221",
+     "de": 5
+    },
+    {
+     "arquivo": "g080",
+     "de": 10
+    },
+    {
+     "arquivo": "g050",
+     "de": 2
+    },
+    {
+     "arquivo": "g062",
+     "de": 2
+    }
+   ]
+  },
+  {
+   "id": "rotina",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 27.99,
+    "ate": 33.81
+   },
+   "imagens": [
+    {
+     "arquivo": "g182",
+     "de": 2
+    },
+    {
+     "arquivo": "g189",
+     "de": 1
+    }
+   ]
+  },
+  {
+   "id": "tecnica",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 35.24,
+    "ate": 40.74
+   },
+   "imagens": [
+    {
+     "arquivo": "g159",
+     "de": 5
+    },
+    {
+     "arquivo": "g160",
+     "de": 10
+    },
+    {
+     "arquivo": "g019",
+     "de": 2
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "COMPROMISSO|E técnica caminhando juntos",
+     "em": 36.9
+    }
+   ]
+  },
+  {
+   "id": "evolucao",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 42.22,
+    "ate": 51.92
+   },
+   "imagens": [
+    {
+     "arquivo": "raio2",
+     "de": 0,
+     "duracao": 2.3
+    },
+    {
+     "arquivo": "g093",
+     "de": 15,
+     "duracao": 2.3
+    },
+    {
+     "arquivo": "g076",
+     "de": 5
+    },
+    {
+     "arquivo": "g203",
+     "de": 3
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "ÂNGULOS DE COBB|Regredindo",
+     "em": 43.2
+    }
+   ]
+  },
+  {
+   "id": "obrigado",
+   "fala": {
+    "arquivo": "fala2",
+    "de": 54.0,
+    "ate": 79.35
+   },
+   "pilulas": [
+    {
+     "texto": "2027|Lutando por cada grau de evolução",
+     "em": 72.3
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "titulo": "Contem com a gente",
+  "botao": "Tamo junto",
+  "rodape": "Rede Escoliose RN · obrigado por 2026",
+  "duracao": 3.0
+ },
+ "clipes": {}
+}
