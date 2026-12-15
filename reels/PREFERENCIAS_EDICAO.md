@@ -320,3 +320,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Dividido.tsx agora aceita `marca` (antes era fixo Rede Escoliose). Estilo limpo, 3 selos curtos, sem legenda.
 - Evitados: clipes com texto queimado, o 022 (laser no encaixe) e clipes já usados no "dia do movimento".
 - Fim de ano (rede escoliose) ficou em stand-by na prévia 3.
+- Prévia 2: reclamou do corte (corpo e imagens muito cortados na tela dividida). Solução: vídeo reduzido dentro de cada metade (altura 1300) com fundo desfocado nas laterais; painel da fala pré-montado no ffmpeg (fala_painel.mp4).

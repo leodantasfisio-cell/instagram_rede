@@ -28,10 +28,13 @@ export type EdicaoDividido = {
   estilo?: 'limpo';
   telaCheia?: boolean;
   marca?: string;
+  // altura (px) do vídeo inteiro dentro de cada metade; mostra mais do quadro, com fundo desfocado nas laterais
+  altura?: number;
 };
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 let MEIO = 960;
+let ALTURA = 0;
 const SOBRE = 0.35; // sobreposição entre cenas para a transição
 
 const Midia: React.FC<{c: Cena; i: number; limpo?: boolean}> = ({c, i, limpo}) => {
@@ -44,12 +47,33 @@ const Midia: React.FC<{c: Cena; i: number; limpo?: boolean}> = ({c, i, limpo}) =
   const clip = i % 2 ? `inset(0 0 0 ${100 - abre}%)` : `inset(0 ${100 - abre}% 0 0)`;
   return (
     <AbsoluteFill style={{height: MEIO, overflow: 'hidden', clipPath: limpo ? undefined : clip, opacity: limpo ? abre / 100 : 1}}>
+      {ALTURA ? (
+        <Encaixado src={c.arquivo} de={c.de} pos={c.pos} altura={ALTURA} />
+      ) : (
       <OffthreadVideo
         src={staticFile(c.arquivo)}
         trimBefore={Math.round(c.de * fps)}
         muted
         style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.pos ?? '50% 40%', transform: `scale(${zoom * (c.zoom ?? 1)})`, transformOrigin: c.origem ?? '50% 50%'}}
       />
+      )}
+    </AbsoluteFill>
+  );
+};
+
+
+// Vídeo vertical reduzido para caber mais do quadro na metade, com o próprio vídeo desfocado atrás.
+const Encaixado: React.FC<{src: string; de: number; pos?: string; altura: number; audio?: boolean; fundo?: string}> = ({src, de, pos, altura, audio, fundo}) => {
+  const {fps} = useVideoConfig();
+  const largura = (altura * 9) / 16;
+  const fy = parseFloat((pos ?? '50% 40%').split(' ')[1]) / 100;
+  const topo = -(altura - 960) * fy;
+  return (
+    <AbsoluteFill>
+      <OffthreadVideo src={staticFile(fundo ?? src)} trimBefore={Math.round(de * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: fundo ? undefined : 'blur(28px) brightness(0.6)', transform: 'scale(1.15)'}} />
+      <div style={{position: 'absolute', left: (1080 - largura) / 2, top: topo, width: largura, height: altura}}>
+        <OffthreadVideo src={staticFile(src)} trimBefore={Math.round(de * fps)} muted={!audio} style={{width: '100%', height: '100%'}} />
+      </div>
     </AbsoluteFill>
   );
 };
@@ -172,6 +196,7 @@ const Som: React.FC<{arquivo: string; em: number; volume: number}> = ({arquivo, 
 export const DivididoReel: React.FC<{edicao: EdicaoDividido}> = ({edicao}) => {
   aplicarMarca((edicao.marca ?? 'redeEscoliose') as 'redeEscoliose');
   MEIO = edicao.telaCheia ? 1920 : 960;
+  ALTURA = edicao.altura ?? 0;
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const f = (s: number) => Math.round(s * fps);
@@ -184,7 +209,7 @@ export const DivididoReel: React.FC<{edicao: EdicaoDividido}> = ({edicao}) => {
         <Audio src={staticFile(edicao.fala)} />
       ) : (
         <AbsoluteFill style={{top: MEIO, height: 1920 - MEIO, overflow: 'hidden'}}>
-          <OffthreadVideo src={staticFile(edicao.fala)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 26%'}} />
+          {ALTURA && !edicao.fala.includes('_painel') ? <Encaixado src={edicao.fala} de={0} pos="50% 20%" altura={ALTURA} audio /> : <OffthreadVideo src={staticFile(edicao.fala)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 26%'}} />}
         </AbsoluteFill>
       )}
       {/* mídias, metade de cima */}
