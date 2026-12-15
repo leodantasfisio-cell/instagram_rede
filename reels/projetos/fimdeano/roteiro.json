@@ -45,16 +45,16 @@
      "de": 5
     },
     {
-     "arquivo": "g080",
-     "de": 10
+     "arquivo": "g132",
+     "de": 3
     },
     {
      "arquivo": "g050",
      "de": 2
     },
     {
-     "arquivo": "g062",
-     "de": 2
+     "arquivo": "g059",
+     "de": 1
     }
    ]
   },
@@ -67,12 +67,12 @@
    },
    "imagens": [
     {
-     "arquivo": "g182",
-     "de": 2
+     "arquivo": "g153",
+     "de": 5
     },
     {
-     "arquivo": "g189",
-     "de": 1
+     "arquivo": "g174",
+     "de": 2
     }
    ]
   },
@@ -113,18 +113,18 @@
    },
    "imagens": [
     {
-     "arquivo": "raio2",
+     "arquivo": "raio3",
      "de": 0,
      "duracao": 2.3
     },
     {
-     "arquivo": "g093",
-     "de": 15,
+     "arquivo": "g170",
+     "de": 1,
      "duracao": 2.3
     },
     {
-     "arquivo": "g076",
-     "de": 5
+     "arquivo": "g202",
+     "de": 8
     },
     {
      "arquivo": "g203",

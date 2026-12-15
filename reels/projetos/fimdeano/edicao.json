@@ -30,8 +30,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g080.mp4",
-   "de": 10,
+   "arquivo": "media/escv/g132.mp4",
+   "de": 3,
    "velocidade": 1.0,
    "em": 8.267499999999998,
    "duracao": 2.8975,
@@ -48,8 +48,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g062.mp4",
-   "de": 2,
+   "arquivo": "media/escv/g059.mp4",
+   "de": 1,
    "velocidade": 1.0,
    "em": 14.0625,
    "duracao": 2.8975,
@@ -57,8 +57,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g182.mp4",
-   "de": 2,
+   "arquivo": "media/escv/g153.mp4",
+   "de": 5,
    "velocidade": 1.0,
    "em": 16.96,
    "duracao": 2.910000000000002,
@@ -66,8 +66,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g189.mp4",
-   "de": 1,
+   "arquivo": "media/escv/g174.mp4",
+   "de": 2,
    "velocidade": 1.0,
    "em": 19.870000000000005,
    "duracao": 2.910000000000002,
@@ -102,7 +102,7 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/raio2.mp4",
+   "arquivo": "media/escv/raio3.mp4",
    "de": 0,
    "velocidade": 1.0,
    "em": 28.280000000000005,
@@ -111,8 +111,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g093.mp4",
-   "de": 15,
+   "arquivo": "media/escv/g170.mp4",
+   "de": 1,
    "velocidade": 1.0,
    "em": 30.580000000000005,
    "duracao": 2.3,
@@ -120,8 +120,8 @@
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g076.mp4",
-   "de": 5,
+   "arquivo": "media/escv/g202.mp4",
+   "de": 8,
    "velocidade": 1.0,
    "em": 32.88,
    "duracao": 2.5500000000000016,
