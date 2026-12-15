@@ -106,34 +106,34 @@
    "de": 0,
    "velocidade": 1.0,
    "em": 28.280000000000005,
-   "duracao": 2.3,
+   "duracao": 2.230000000000004,
    "volume": 0,
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g170.mp4",
-   "de": 1,
+   "arquivo": "media/escv/g211.mp4",
+   "de": 10,
    "velocidade": 1.0,
-   "em": 30.580000000000005,
-   "duracao": 2.3,
+   "em": 30.51000000000001,
+   "duracao": 1.456666666666668,
    "volume": 0,
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g202.mp4",
-   "de": 8,
+   "arquivo": "media/escv/g224.mp4",
+   "de": 30,
    "velocidade": 1.0,
-   "em": 32.88,
-   "duracao": 2.5500000000000016,
+   "em": 31.966666666666676,
+   "duracao": 1.456666666666668,
    "volume": 0,
    "congelar": false
   },
   {
-   "arquivo": "media/escv/g203.mp4",
-   "de": 3,
+   "arquivo": "media/escv/g206.mp4",
+   "de": 15,
    "velocidade": 1.0,
-   "em": 35.43000000000001,
-   "duracao": 2.5500000000000016,
+   "em": 33.423333333333346,
+   "duracao": 1.456666666666668,
    "volume": 0,
    "congelar": false
   },
@@ -141,7 +141,7 @@
    "arquivo": "media/escv/fala2.mp4",
    "de": 54.0,
    "velocidade": 1.0,
-   "em": 37.980000000000004,
+   "em": 34.88000000000001,
    "duracao": 25.349999999999994,
    "volume": 1
   }
@@ -180,7 +180,14 @@
    "de": 42.22,
    "velocidade": 1.0,
    "em": 28.280000000000005,
-   "duracao": 9.700000000000003
+   "duracao": 2.230000000000004
+  },
+  {
+   "arquivo": "media/escv/fala2.mp4",
+   "de": 47.55,
+   "velocidade": 1.0,
+   "em": 30.51000000000001,
+   "duracao": 4.3700000000000045
   }
  ],
  "textos": [
@@ -200,14 +207,14 @@
   },
   {
    "tipo": "pilula",
-   "em": 29.26,
-   "duracao": 8.72,
+   "em": 29.06,
+   "duracao": 1.45,
    "texto": "ÂNGULOS DE COBB|Regredindo",
    "ordem": 0
   },
   {
    "tipo": "pilula",
-   "em": 56.28,
+   "em": 53.18,
    "duracao": 7.05,
    "texto": "2027|Lutando por cada grau de evolução",
    "ordem": 0
@@ -241,12 +248,18 @@
   {
    "id": "evolucao",
    "em": 28.280000000000005,
-   "duracao": 9.700000000000003,
+   "duracao": 2.230000000000004,
+   "painel": null
+  },
+  {
+   "id": "sorrir",
+   "em": 30.51000000000001,
+   "duracao": 4.3700000000000045,
    "painel": null
   },
   {
    "id": "obrigado",
-   "em": 37.980000000000004,
+   "em": 34.88000000000001,
    "duracao": 25.349999999999994,
    "painel": null
   }
@@ -257,7 +270,7 @@
   "rodape": "Rede Escoliose RN · obrigado por 2026",
   "duracao": 3.0
  },
- "duracaoFala": 63.33,
+ "duracaoFala": 60.23,
  "legendas": [],
  "palavrasChave": [],
  "impactos": [],

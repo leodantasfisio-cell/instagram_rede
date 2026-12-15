@@ -313,3 +313,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Poucas tarjas (2026 / compromisso / ângulos de Cobb / 2027), sem trilha, sem legenda. Tirado o "dá pra eu ler? posso?" do começo.
 - Evitar clipes do Drive que já têm texto queimado (ex.: "Luta contra a escoliose", "Caso de hipercifose").
 - Prévia 2: pediu folha numerada dos clipes para escolher trocas (bom recurso para próximos). Trocou 6 de 15; saiu raio-X em print de celular (preferir raio-X limpo).
+- Prévia 3: eu deixei passar frase repetida ('posturas se transformarem' dita 2x) — checar repetições na transcrição antes de mandar prévia. No fim, preferiu cenas do Léo COM os pacientes (pode reaproveitar clipes de outros reels).

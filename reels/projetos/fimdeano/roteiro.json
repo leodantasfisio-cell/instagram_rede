@@ -109,32 +109,40 @@
    "voz": {
     "arquivo": "fala2",
     "de": 42.22,
-    "ate": 51.92
+    "ate": 44.45
    },
    "imagens": [
     {
      "arquivo": "raio3",
-     "de": 0,
-     "duracao": 2.3
-    },
-    {
-     "arquivo": "g170",
-     "de": 1,
-     "duracao": 2.3
-    },
-    {
-     "arquivo": "g202",
-     "de": 8
-    },
-    {
-     "arquivo": "g203",
-     "de": 3
+     "de": 0
     }
    ],
    "pilulas": [
     {
      "texto": "ÂNGULOS DE COBB|Regredindo",
-     "em": 43.2
+     "em": 43.0
+    }
+   ]
+  },
+  {
+   "id": "sorrir",
+   "voz": {
+    "arquivo": "fala2",
+    "de": 47.55,
+    "ate": 51.92
+   },
+   "imagens": [
+    {
+     "arquivo": "g211",
+     "de": 10
+    },
+    {
+     "arquivo": "g224",
+     "de": 30
+    },
+    {
+     "arquivo": "g206",
+     "de": 15
     }
    ]
   },
