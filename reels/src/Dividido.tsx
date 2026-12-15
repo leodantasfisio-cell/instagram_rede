@@ -27,6 +27,7 @@ export type EdicaoDividido = {
   cta: {titulo: string; botao: string; duracao: number};
   estilo?: 'limpo';
   telaCheia?: boolean;
+  marca?: string;
 };
 
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -169,7 +170,7 @@ const Som: React.FC<{arquivo: string; em: number; volume: number}> = ({arquivo, 
 };
 
 export const DivididoReel: React.FC<{edicao: EdicaoDividido}> = ({edicao}) => {
-  aplicarMarca('redeEscoliose');
+  aplicarMarca((edicao.marca ?? 'redeEscoliose') as 'redeEscoliose');
   MEIO = edicao.telaCheia ? 1920 : 960;
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -199,7 +200,7 @@ export const DivididoReel: React.FC<{edicao: EdicaoDividido}> = ({edicao}) => {
       {/* barra de progresso e marca */}
       {edicao.estilo === 'limpo' ? null : <AbsoluteFill style={{height: 8, width: 1080 * progresso, background: cores.azulClaro}} />}
       <AbsoluteFill style={{top: 60, left: 'auto', right: 40, width: 'auto', height: 'auto'}}>
-        <div style={{fontFamily: fonte, fontWeight: 700, fontSize: 30, color: '#fff', background: 'rgba(11,46,102,0.7)', padding: '8px 20px', borderRadius: 999}}>{marcaAtiva.handle}</div>
+        <div style={{fontFamily: fonte, fontWeight: 700, fontSize: 30, color: '#fff', background: `${cores.azulEscuro}B3`, padding: '8px 20px', borderRadius: 999}}>{marcaAtiva.handle}</div>
       </AbsoluteFill>
       {edicao.selos.map((s, i) => (
         <Sequence key={i} from={f(s.em)} durationInFrames={f(s.ate - s.em)}>

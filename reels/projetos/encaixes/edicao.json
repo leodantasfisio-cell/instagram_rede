@@ -1,0 +1,138 @@
+{
+ "duracao": 38.7,
+ "fala": "media/div/fala.mp4",
+ "marca": "centroAmputados",
+ "estilo": "limpo",
+ "cenas": [
+  {
+   "arquivo": "media/div/c020.mp4",
+   "em": 0,
+   "ate": 2.6,
+   "de": 3,
+   "pos": "50% 45%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c043.mp4",
+   "em": 2.6,
+   "ate": 4.9,
+   "de": 5,
+   "pos": "50% 75%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c006.mp4",
+   "em": 4.9,
+   "ate": 7.3,
+   "de": 3,
+   "pos": "50% 35%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c002.mp4",
+   "em": 7.3,
+   "ate": 9.7,
+   "de": 1,
+   "pos": "50% 30%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c092.mp4",
+   "em": 9.7,
+   "ate": 13.0,
+   "de": 6,
+   "pos": "50% 55%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c060.mp4",
+   "em": 13.0,
+   "ate": 16.3,
+   "de": 1,
+   "pos": "50% 45%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c054.mp4",
+   "em": 16.3,
+   "ate": 19.5,
+   "de": 15,
+   "pos": "50% 60%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c057.mp4",
+   "em": 19.5,
+   "ate": 22.5,
+   "de": 2,
+   "pos": "50% 45%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c063.mp4",
+   "em": 22.5,
+   "ate": 25.8,
+   "de": 1,
+   "pos": "50% 55%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c061.mp4",
+   "em": 25.8,
+   "ate": 28.6,
+   "de": 3,
+   "pos": "50% 70%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c066.mp4",
+   "em": 28.6,
+   "ate": 30.8,
+   "de": 1,
+   "pos": "50% 60%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c073.mp4",
+   "em": 30.8,
+   "ate": 33.0,
+   "de": 0,
+   "pos": "50% 55%",
+   "zoom": 1.0
+  },
+  {
+   "arquivo": "media/div/c095.mp4",
+   "em": 33.0,
+   "ate": 38.7,
+   "de": 2,
+   "pos": "50% 60%",
+   "zoom": 1.0
+  }
+ ],
+ "legendas": [],
+ "selos": [
+  {
+   "em": 0.4,
+   "ate": 4.7,
+   "texto": "2 ENCAIXES",
+   "tipo": "titulo"
+  },
+  {
+   "em": 17.0,
+   "ate": 25.6,
+   "texto": "1º provisório → 2º definitivo",
+   "tipo": "pergunta"
+  },
+  {
+   "em": 29.3,
+   "ate": 32.6,
+   "texto": "Evite o gasto duplo",
+   "tipo": "pergunta"
+  }
+ ],
+ "cta": {
+  "titulo": "Orçamento completo, sem surpresas",
+  "botao": "Fale com a equipe",
+  "duracao": 3.0
+ }
+}

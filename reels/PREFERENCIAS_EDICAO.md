@@ -314,3 +314,9 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Evitar clipes do Drive que já têm texto queimado (ex.: "Luta contra a escoliose", "Caso de hipercifose").
 - Prévia 2: pediu folha numerada dos clipes para escolher trocas (bom recurso para próximos). Trocou 6 de 15; saiu raio-X em print de celular (preferir raio-X limpo).
 - Prévia 3: eu deixei passar frase repetida ('posturas se transformarem' dita 2x) — checar repetições na transcrição antes de mandar prévia. No fim, preferiu cenas do Léo COM os pacientes (pode reaproveitar clipes de outros reels).
+
+## 2 encaixes — provisório e definitivo (@centroamputadosrn, dez/2026)
+- Léo mandou o vídeo já pré-editado (fala contínua, 44 s). Pediu tela dividida: em cima cotos, encaixes, provas de encaixe; embaixo ele falando.
+- Dividido.tsx agora aceita `marca` (antes era fixo Rede Escoliose). Estilo limpo, 3 selos curtos, sem legenda.
+- Evitados: clipes com texto queimado, o 022 (laser no encaixe) e clipes já usados no "dia do movimento".
+- Fim de ano (rede escoliose) ficou em stand-by na prévia 3.
