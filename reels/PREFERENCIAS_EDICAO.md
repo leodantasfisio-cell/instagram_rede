@@ -328,3 +328,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Feito: câmera (gancho) → voz (cadeira de rodas) → câmera ("muita gente acha…") → voz (coto) → câmera ("a preparação começa…") → voz (treino) → câmera no CTA.
 - Já mando a folha numerada das imagens junto com a prévia (ele gosta de apontar trocas pelo número).
 - Prévia 2: trocou as imagens 2 e 3 (prótese sendo montada e muletas de perto) por paciente andando de muletas e paciente de pé com a prótese.
+- Aprovado na prévia 2; final gerado (reel_esperar.mp4).
