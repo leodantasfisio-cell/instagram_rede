@@ -1,0 +1,141 @@
+{
+ "titulo": "Não espere meses na cadeira de rodas",
+ "marca": "centroAmputados",
+ "pasta": "media/v4",
+ "velocidadeFala": 1.0,
+ "legendas": false,
+ "semWhoosh": true,
+ "estiloTexto": "pro",
+ "_obs": "Alterna: Léo na câmera / voz com imagens.",
+ "blocos": [
+  {
+   "id": "abre",
+   "fala": {
+    "arquivo": "fala",
+    "de": 11.9,
+    "ate": 17.25
+   }
+  },
+  {
+   "id": "cadeira",
+   "voz": {
+    "arquivo": "fala",
+    "de": 17.25,
+    "ate": 26.4
+   },
+   "imagens": [
+    {
+     "arquivo": "c091",
+     "de": 2
+    },
+    {
+     "arquivo": "c090",
+     "de": 4
+    },
+    {
+     "arquivo": "c029",
+     "de": 20
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "ESPERAR MESES|Pode atrasar a volta a caminhar",
+     "em": 18.6
+    }
+   ]
+  },
+  {
+   "id": "acha",
+   "fala": {
+    "arquivo": "fala",
+    "de": 27.9,
+    "ate": 33.5
+   }
+  },
+  {
+   "id": "coto",
+   "voz": {
+    "arquivo": "fala",
+    "de": 33.5,
+    "ate": 41.85
+   },
+   "imagens": [
+    {
+     "arquivo": "c065",
+     "de": 1
+    },
+    {
+     "arquivo": "c062",
+     "de": 1
+    },
+    {
+     "arquivo": "c067",
+     "de": 2
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "O COTO|Incha e a musculatura encurta",
+     "em": 35.3
+    }
+   ]
+  },
+  {
+   "id": "prepara",
+   "fala": {
+    "arquivo": "fala",
+    "de": 44.05,
+    "ate": 48.4
+   }
+  },
+  {
+   "id": "acompanha",
+   "voz": {
+    "arquivo": "fala",
+    "de": 48.4,
+    "ate": 55.4
+   },
+   "imagens": [
+    {
+     "arquivo": "c011",
+     "de": 5
+    },
+    {
+     "arquivo": "c047",
+     "de": 15
+    },
+    {
+     "arquivo": "c080",
+     "de": 2
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "PREPARAÇÃO|Acompanhamento desde o início",
+     "em": 49.2
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "fala": {
+    "arquivo": "fala",
+    "de": 57.0,
+    "ate": 67.75
+   },
+   "pilulas": [
+    {
+     "texto": "AVALIAÇÃO GRATUITA|Clique e agende",
+     "em": 62.6
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "titulo": "Avaliação gratuita",
+  "botao": "Agende agora",
+  "rodape": "Centro de Reabilitação · Ortorio Cidade Verde",
+  "duracao": 3.0
+ },
+ "clipes": {}
+}

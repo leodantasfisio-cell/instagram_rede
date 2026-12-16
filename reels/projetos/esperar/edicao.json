@@ -1,0 +1,229 @@
+{
+ "fps": 30,
+ "marca": "centroAmputados",
+ "video": [
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 11.9,
+   "velocidade": 1.0,
+   "em": 0.0,
+   "duracao": 5.35,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/v4/c091.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 5.35,
+   "duracao": 3.0499999999999994,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c090.mp4",
+   "de": 4,
+   "velocidade": 1.0,
+   "em": 8.399999999999999,
+   "duracao": 3.0499999999999994,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c029.mp4",
+   "de": 20,
+   "velocidade": 1.0,
+   "em": 11.449999999999998,
+   "duracao": 3.0499999999999994,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 27.9,
+   "velocidade": 1.0,
+   "em": 14.499999999999998,
+   "duracao": 5.600000000000001,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/v4/c065.mp4",
+   "de": 1,
+   "velocidade": 1.0,
+   "em": 20.1,
+   "duracao": 2.7833333333333337,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c062.mp4",
+   "de": 1,
+   "velocidade": 1.0,
+   "em": 22.883333333333336,
+   "duracao": 2.7833333333333337,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c067.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 25.66666666666667,
+   "duracao": 2.7833333333333337,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 44.05,
+   "velocidade": 1.0,
+   "em": 28.450000000000003,
+   "duracao": 4.350000000000001,
+   "volume": 1
+  },
+  {
+   "arquivo": "media/v4/c011.mp4",
+   "de": 5,
+   "velocidade": 1.0,
+   "em": 32.800000000000004,
+   "duracao": 2.3333333333333335,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c047.mp4",
+   "de": 15,
+   "velocidade": 1.0,
+   "em": 35.13333333333334,
+   "duracao": 2.3333333333333335,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/c080.mp4",
+   "de": 2,
+   "velocidade": 1.0,
+   "em": 37.466666666666676,
+   "duracao": 2.3333333333333335,
+   "volume": 0,
+   "congelar": false
+  },
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 57.0,
+   "velocidade": 1.0,
+   "em": 39.800000000000004,
+   "duracao": 10.75,
+   "volume": 1
+  }
+ ],
+ "audio": [
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 17.25,
+   "velocidade": 1.0,
+   "em": 5.35,
+   "duracao": 9.149999999999999
+  },
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 33.5,
+   "velocidade": 1.0,
+   "em": 20.1,
+   "duracao": 8.350000000000001
+  },
+  {
+   "arquivo": "media/v4/fala.mp4",
+   "de": 48.4,
+   "velocidade": 1.0,
+   "em": 32.800000000000004,
+   "duracao": 7.0
+  }
+ ],
+ "textos": [
+  {
+   "tipo": "pilula",
+   "em": 6.7,
+   "duracao": 7.8,
+   "texto": "ESPERAR MESES|Pode atrasar a volta a caminhar",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 21.9,
+   "duracao": 6.55,
+   "texto": "O COTO|Incha e a musculatura encurta",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 33.6,
+   "duracao": 6.2,
+   "texto": "PREPARAÇÃO|Acompanhamento desde o início",
+   "ordem": 0
+  },
+  {
+   "tipo": "pilula",
+   "em": 45.4,
+   "duracao": 5.15,
+   "texto": "AVALIAÇÃO GRATUITA|Clique e agende",
+   "ordem": 0
+  }
+ ],
+ "blocos": [
+  {
+   "id": "abre",
+   "em": 0.0,
+   "duracao": 5.35,
+   "painel": null
+  },
+  {
+   "id": "cadeira",
+   "em": 5.35,
+   "duracao": 9.149999999999999,
+   "painel": null
+  },
+  {
+   "id": "acha",
+   "em": 14.499999999999998,
+   "duracao": 5.600000000000001,
+   "painel": null
+  },
+  {
+   "id": "coto",
+   "em": 20.1,
+   "duracao": 8.350000000000001,
+   "painel": null
+  },
+  {
+   "id": "prepara",
+   "em": 28.450000000000003,
+   "duracao": 4.350000000000001,
+   "painel": null
+  },
+  {
+   "id": "acompanha",
+   "em": 32.800000000000004,
+   "duracao": 7.0,
+   "painel": null
+  },
+  {
+   "id": "cta",
+   "em": 39.800000000000004,
+   "duracao": 10.75,
+   "painel": null
+  }
+ ],
+ "cta": {
+  "titulo": "Avaliação gratuita",
+  "botao": "Agende agora",
+  "rodape": "Centro de Reabilitação · Ortorio Cidade Verde",
+  "duracao": 3.0
+ },
+ "duracaoFala": 50.55,
+ "legendas": [],
+ "palavrasChave": [],
+ "impactos": [],
+ "trilha": null,
+ "semWhoosh": true,
+ "estiloTexto": "pro"
+}

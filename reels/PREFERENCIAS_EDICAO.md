@@ -322,3 +322,8 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Fim de ano (rede escoliose) ficou em stand-by na prévia 3.
 - Prévia 2: reclamou do corte (corpo e imagens muito cortados na tela dividida). Solução: vídeo reduzido dentro de cada metade (altura 1300) com fundo desfocado nas laterais; painel da fala pré-montado no ffmpeg (fala_painel.mp4).
 - Aprovado na prévia 2; final gerado (reel_encaixes.mp4).
+
+## Não espere meses na cadeira de rodas (@centroamputadosrn, dez/2026)
+- Pedido: alternar — Léo na câmera, depois só a voz com imagens, e volta, e assim por diante.
+- Feito: câmera (gancho) → voz (cadeira de rodas) → câmera ("muita gente acha…") → voz (coto) → câmera ("a preparação começa…") → voz (treino) → câmera no CTA.
+- Já mando a folha numerada das imagens junto com a prévia (ele gosta de apontar trocas pelo número).
