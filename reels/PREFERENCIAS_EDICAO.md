@@ -337,3 +337,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Sem trilha (música entra no Instagram), sem o áudio original.
 - Mudou o plano: usar um vídeo dele falando como base (voz sobre os vídeos dela), abrir com a foto dela com o Léo e o marido e fechar a parte dela com a foto dela com o Léo; Léo na câmera só no CTA.
 - Atenção: a Rosicleia é amputada ABAIXO do joelho (eu tinha escrito "acima" no gancho da 1ª versão). Conferir o nível da amputação nas imagens antes de escrever.
+- Prévia 2: tirar os cards (sem tarjas neste); entrou vídeo dela amarrando o tênis na prótese logo após a foto de abertura (horizontal recortado para vertical). Frase 'se movimentar' estava duplicada: agora confiro o áudio final transcrevendo a prévia antes de mandar.

@@ -22,6 +22,11 @@
      "duracao": 3.4
     },
     {
+     "arquivo": "tenis",
+     "de": 1.5,
+     "duracao": 3.4
+    },
+    {
      "arquivo": "WA0013",
      "de": 1
     }
@@ -42,12 +47,6 @@
     {
      "arquivo": "WA0013",
      "de": 4.6
-    }
-   ],
-   "pilulas": [
-    {
-     "texto": "PRÓTESE REFORÇADA|Para uma rotina nada leve",
-     "em": 16.5
     }
    ]
   },
@@ -71,20 +70,6 @@
    ]
   },
   {
-   "id": "seguranca1",
-   "voz": {
-    "arquivo": "fala",
-    "de": 26.7,
-    "ate": 28.28
-   },
-   "imagens": [
-    {
-     "arquivo": "WA0013",
-     "de": 8
-    }
-   ]
-  },
-  {
    "id": "seguranca2",
    "voz": {
     "arquivo": "fala",
@@ -93,14 +78,13 @@
    },
    "imagens": [
     {
+     "arquivo": "WA0013",
+     "de": 8,
+     "duracao": 1.6
+    },
+    {
      "arquivo": "foto13",
      "de": 0
-    }
-   ],
-   "pilulas": [
-    {
-     "texto": "SEGURANÇA|Para se movimentar de verdade",
-     "em": 31.6
     }
    ]
   },
@@ -110,13 +94,7 @@
     "arquivo": "fala",
     "de": 33.45,
     "ate": 41.0
-   },
-   "pilulas": [
-    {
-     "texto": "AVALIAÇÃO GRATUITA|Agende agora",
-     "em": 38.0
-    }
-   ]
+   }
   }
  ],
  "cta": {
