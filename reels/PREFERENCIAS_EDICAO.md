@@ -330,3 +330,8 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Prévia 2: trocou as imagens 2 e 3 (prótese sendo montada e muletas de perto) por paciente andando de muletas e paciente de pé com a prótese.
 - Aprovado na prévia 2; final gerado (reel_esperar.mp4).
 - Fim de ano: aprovado na prévia 3; final gerado (reel_fimdeano.mp4).
+
+## Rosicleia na academia (@centroamputadosrn, dez/2026)
+- Material: 4 vídeos de WhatsApp (480p, música do celular no áudio). Paciente Rosicleia, autorizada a mostrar o rosto.
+- Escolheu a ideia 1 entre três propostas: reel curto sem fala, gancho "Amputação acima do joelho" + exercícios com tarjas + "A reabilitação não termina quando a prótese chega".
+- Sem trilha (música entra no Instagram), sem o áudio original.

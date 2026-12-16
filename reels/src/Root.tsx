@@ -15,6 +15,7 @@ import fimJson from '../projetos/fimdeano/edicao.json';
 import encaixesJson from '../projetos/encaixes/edicao.json';
 import esperarJson from '../projetos/esperar/edicao.json';
 import lote_reel_antes_depois from '../projetos/lote_dez/reel_antes_depois.json';
+import rosiJson from '../projetos/rosicleia/reel.json';
 import lote_reel_etapas from '../projetos/lote_dez/reel_etapas.json';
 import lote_reel_treinos from '../projetos/lote_dez/reel_treinos.json';
 import lote_s01_pergunta from '../projetos/lote_dez/s01_pergunta.json';
@@ -103,6 +104,15 @@ export const Root: React.FC = () => (
         sub: 'de diferença entre as pernas',
         etiqueta: 'Órtese sob medida',
       }}
+    />
+    <Composition
+      id="Rosicleia"
+      component={PisadaTelaReel}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={Math.round(duracaoPisadaTela(rosiJson as unknown as EdicaoPisadaTela) * 30)}
+      defaultProps={{edicao: rosiJson as unknown as EdicaoPisadaTela}}
     />
     <Composition
       id="Lote-reel-antes-depois"

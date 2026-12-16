@@ -1,0 +1,104 @@
+{
+ "cenas": [
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0013.mp4",
+   "de": 1,
+   "dur": 3.2,
+   "textoNoTopo": true,
+   "gancho": "Amputação acima do joelho. E olha ela aqui:"
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0013.mp4",
+   "de": 4.6,
+   "dur": 2.8,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Puxada para ganhar força",
+     "rotulo": "BRAÇOS"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0013.mp4",
+   "de": 8,
+   "dur": 2.8,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Remada para postura e equilíbrio",
+     "rotulo": "COSTAS"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0014.mp4",
+   "de": 6,
+   "dur": 3.0,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Fortalecendo junto com a prótese",
+     "rotulo": "PERNAS"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0015.mp4",
+   "de": 4,
+   "dur": 3.0,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Bike para ganhar fôlego",
+     "rotulo": "CONDICIONAMENTO"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0016.mp4",
+   "de": 5,
+   "dur": 3.2,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "Força de verdade",
+     "rotulo": "LEG PRESS"
+    }
+   ]
+  },
+  {
+   "tipo": "video",
+   "arquivo": "media/rosi/WA0016.mp4",
+   "de": 28,
+   "dur": 3.2,
+   "textoNoTopo": true,
+   "textos": [
+    {
+     "em": 0.2,
+     "texto": "A reabilitação não termina quando a prótese chega"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "titulo": "Conheça nosso centro de reabilitação",
+  "botao": "Link na bio",
+  "rodape": "Ortorio Cidade Verde",
+  "icone": "💚",
+  "duracao": 3.2
+ },
+ "marca": "centroAmputados",
+ "ganchoTopo": true
+}
