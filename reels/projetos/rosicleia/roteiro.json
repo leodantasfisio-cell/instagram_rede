@@ -1,0 +1,129 @@
+{
+ "titulo": "Rosicleia: prótese reforçada",
+ "marca": "centroAmputados",
+ "pasta": "media/rosi",
+ "velocidadeFala": 1.0,
+ "legendas": false,
+ "semWhoosh": true,
+ "estiloTexto": "pro",
+ "_obs": "Voz do Léo sobre vídeos da Rosicleia; abre com foto dela com o Léo e o marido, fecha com foto dela com o Léo; Léo na câmera só no CTA.",
+ "blocos": [
+  {
+   "id": "abre",
+   "voz": {
+    "arquivo": "fala",
+    "de": 4.6,
+    "ate": 13.05
+   },
+   "imagens": [
+    {
+     "arquivo": "foto14",
+     "de": 0,
+     "duracao": 3.4
+    },
+    {
+     "arquivo": "WA0013",
+     "de": 1
+    }
+   ]
+  },
+  {
+   "id": "reforcada",
+   "voz": {
+    "arquivo": "fala",
+    "de": 14.45,
+    "ate": 20.55
+   },
+   "imagens": [
+    {
+     "arquivo": "WA0014",
+     "de": 6
+    },
+    {
+     "arquivo": "WA0013",
+     "de": 4.6
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "PRÓTESE REFORÇADA|Para uma rotina nada leve",
+     "em": 16.5
+    }
+   ]
+  },
+  {
+   "id": "rotina",
+   "voz": {
+    "arquivo": "fala",
+    "de": 21.1,
+    "ate": 25.97
+   },
+   "imagens": [
+    {
+     "arquivo": "WA0016",
+     "de": 5,
+     "duracao": 1.3
+    },
+    {
+     "arquivo": "WA0015",
+     "de": 4
+    }
+   ]
+  },
+  {
+   "id": "seguranca1",
+   "voz": {
+    "arquivo": "fala",
+    "de": 26.7,
+    "ate": 28.28
+   },
+   "imagens": [
+    {
+     "arquivo": "WA0013",
+     "de": 8
+    }
+   ]
+  },
+  {
+   "id": "seguranca2",
+   "voz": {
+    "arquivo": "fala",
+    "de": 29.5,
+    "ate": 33.45
+   },
+   "imagens": [
+    {
+     "arquivo": "foto13",
+     "de": 0
+    }
+   ],
+   "pilulas": [
+    {
+     "texto": "SEGURANÇA|Para se movimentar de verdade",
+     "em": 31.6
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "fala": {
+    "arquivo": "fala",
+    "de": 33.45,
+    "ate": 41.0
+   },
+   "pilulas": [
+    {
+     "texto": "AVALIAÇÃO GRATUITA|Agende agora",
+     "em": 38.0
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "titulo": "Avaliação gratuita",
+  "botao": "Agende agora",
+  "rodape": "Ortorio Cidade Verde",
+  "duracao": 3.0
+ },
+ "clipes": {}
+}

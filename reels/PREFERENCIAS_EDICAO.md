@@ -335,3 +335,5 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Material: 4 vídeos de WhatsApp (480p, música do celular no áudio). Paciente Rosicleia, autorizada a mostrar o rosto.
 - Escolheu a ideia 1 entre três propostas: reel curto sem fala, gancho "Amputação acima do joelho" + exercícios com tarjas + "A reabilitação não termina quando a prótese chega".
 - Sem trilha (música entra no Instagram), sem o áudio original.
+- Mudou o plano: usar um vídeo dele falando como base (voz sobre os vídeos dela), abrir com a foto dela com o Léo e o marido e fechar a parte dela com a foto dela com o Léo; Léo na câmera só no CTA.
+- Atenção: a Rosicleia é amputada ABAIXO do joelho (eu tinha escrito "acima" no gancho da 1ª versão). Conferir o nível da amputação nas imagens antes de escrever.
