@@ -339,3 +339,4 @@ olhar 1 quadro por vídeo, só dos mais recentes).
 - Atenção: a Rosicleia é amputada ABAIXO do joelho (eu tinha escrito "acima" no gancho da 1ª versão). Conferir o nível da amputação nas imagens antes de escrever.
 - Prévia 2: tirar os cards (sem tarjas neste); entrou vídeo dela amarrando o tênis na prótese logo após a foto de abertura (horizontal recortado para vertical). Frase 'se movimentar' estava duplicada: agora confiro o áudio final transcrevendo a prévia antes de mandar.
 - Rosicleia: aprovado na prévia 2; final gerado (reel_rosicleia.mp4).
+- Capas Rosicleia: 3 opções (A foto com o Léo 'Ela não para', B leg press 'Rotina nada leve', C tênis 'Perdeu a perna, não o ritmo'); verde da marca, texto na faixa central para o recorte 3:4 do feed.
